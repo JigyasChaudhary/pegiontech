@@ -1,0 +1,29 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="95" fill="none" stroke="#0f172a" stroke-width="2"/>
+  
+  <!-- Pegion Shape (stylized bird/wing) -->
+  <g transform="translate(100, 100)">
+    <!-- Left wing -->
+    <path d="M -30 -20 Q -40 -10 -35 5 Q -25 0 -20 -15 Z" fill="#f59e0b" opacity="0.9"/>
+    
+    <!-- Right wing -->
+    <path d="M 30 -20 Q 40 -10 35 5 Q 25 0 20 -15 Z" fill="#3b82f6" opacity="0.9"/>
+    
+    <!-- Center body -->
+    <circle cx="0" cy="0" r="12" fill="#0f172a"/>
+    
+    <!-- Tail feathers -->
+    <path d="M -8 15 L -5 30 L 0 32 L 5 30 L 8 15 Z" fill="#f59e0b" opacity="0.8"/>
+  </g>
+  
+  <!-- Company name arc -->
+  <defs>
+    <path id="curve" d="M 30 100 A 70 70 0 0 1 170 100" fill="none"/>
+  </defs>
+  <text font-size="18" font-weight="bold" fill="#0f172a" letter-spacing="2">
+    <textPath href="#curve" startOffset="50%" text-anchor="middle">
+      PEGIONTECH
+    </textPath>
+  </text>
+</svg>
